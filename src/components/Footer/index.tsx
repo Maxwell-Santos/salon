@@ -3,7 +3,6 @@ import {
   LinkedinLogo,
   MapPin,
   PaperPlaneTilt,
-  Phone,
   WhatsappLogo,
   Envelope
 } from "phosphor-react"
@@ -38,14 +37,6 @@ export function Footer() {
       <div className="flex flex-col sm:flex-row justify-evenly py-10">
         <div className="flex items-center gap-3 sm:flex-col">
           <div className="p-3 rounded-full aspect-square bg-white/10 mb-2">
-            <Phone size={32} color="#fbbaa1" weight="fill" />
-          </div>
-
-          <span>(11)97776-1749</span>
-        </div>
-
-        <div className="flex items-center gap-3 sm:flex-col">
-          <div className="p-3 rounded-full aspect-square bg-white/10 mb-2">
             <MapPin size={32} color="#fbbaa1" weight="fill" />
           </div>
 
@@ -63,7 +54,7 @@ export function Footer() {
 
       <span className="block text-center py-2 text-sm">
         Copyright &#169;2023{" "}
-        <a href="http://maxwellads.vercel.app">Maxwell Santos</a> - Todos os
+        <a href="https://www.linkedin.com/in/maxwell-santos-2ab722210/">Maxwell Santos</a> - Todos os
         direitos reservados.
       </span>
     </footer>
