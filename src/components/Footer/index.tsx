@@ -3,7 +3,6 @@ import {
   LinkedinLogo,
   MapPin,
   PaperPlaneTilt,
-  Phone,
   WhatsappLogo,
   Envelope
 } from "phosphor-react"
@@ -36,14 +35,6 @@ export function Footer() {
       </div>
 
       <div className="flex flex-col sm:flex-row justify-evenly py-10">
-        <div className="flex items-center gap-3 sm:flex-col">
-          <div className="p-3 rounded-full aspect-square bg-white/10 mb-2">
-            <Phone size={32} color="#fbbaa1" weight="fill" />
-          </div>
-
-          <span>(00)00000-0000</span>
-        </div>
-
         <div className="flex items-center gap-3 sm:flex-col">
           <div className="p-3 rounded-full aspect-square bg-white/10 mb-2">
             <MapPin size={32} color="#fbbaa1" weight="fill" />
